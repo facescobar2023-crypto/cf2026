@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback 2026</title>
+  <!-- Fuente Amatic SC -->
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #121212;
+      color: #f5f5f5;
+      font-family: 'Amatic SC', cursive;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    form {
+      background-color: #1e1e1e;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 36px;
+    }
+
+    input, textarea, select, button {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 10px;
+      border: none;
+      font-size: 24px;
+      font-family: 'Amatic SC', cursive;
+      box-sizing: border-box;
+    }
+
+    input, textarea, select {
+      background-color: #2b2b2b;
+      color: #f5f5f5;
+      resize: vertical;
+    }
+
+    button {
+      background-color: #ff6f61;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff4c3b;
+    }
+
+    textarea {
+      min-height: 80px;
+    }
+  </style>
+</head>
+<body>
+
+<form id="cfForm">
+  <h2>Feedback 2026</h2>
+
+  <input required name="nombre" placeholder="Tu nombre">
+  <input type="number" required min="0" name="anios" placeholder="Cantidad de años siendo amigos">
+  <textarea required name="conocimos" placeholder="¿Cómo nos conocimos?"></textarea>
+  <textarea required name="seguir_tuyo" placeholder="¿Por qué seguirías siendo amigo mío?"></textarea>
+  <textarea required name="seguir_mio" placeholder="¿Por qué debería seguir siendo tu amigo?"></textarea>
+  <textarea name="feedback" placeholder="Overall feedback"></textarea>
+
+  <button type="submit">Enviar</button>
+</form>
+
+<script src="app.js"></script>
+</body>
+</html>
